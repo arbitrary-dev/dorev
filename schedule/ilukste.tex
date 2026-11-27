@@ -31,9 +31,12 @@
 
 \newcommand\mr[1]{\multirow[t]{2}{=}{#1}}
 
-\newcommand\sameday{\multicolumn{2}{c}{%
-	\rule[0.6ex]{1.4em}{0.5pt}/\hskip-1pt/\rule[0.6ex]{1.4em}{0.5pt}}}
-\newcommand\nothing{\rule[0.6ex]{4em}{0.5pt}}
+\newcommand\same{%
+	\rule[0.6ex]{1.4em}{0.5pt}/\hskip-1pt/\rule[0.6ex]{1.4em}{0.5pt}}
+
+\newcommand\sameday{\multicolumn{2}{c}{\same}}
+
+\newcommand\none{\rule[0.6ex]{4em}{0.5pt}}
 
 
 \begin{document}
@@ -98,7 +101,7 @@
 
 25. & Пт & 9.00 & Божественная Литургія \\
 
-26. & Сб & 16.00 & Соборованіе & \nothing \\
+26. & Сб & 16.00 & Соборованіе & \none \\
 
 27. & Вс & 9.00 & Божественная Литургія &
 	\mr{\textbf{Недѣля 30-я по Пятидесятницѣ, святыхъ праотецъ.} \newline
