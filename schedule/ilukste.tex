@@ -1,4 +1,5 @@
 \documentclass[14pt]{extarticle}
+
 \usepackage[a4paper, margin=1cm]{geometry}
 \usepackage{fontspec}
 \usepackage[russian]{babel}
@@ -38,6 +39,14 @@
 
 \newcommand\none{\rule[0.6ex]{4em}{0.5pt}}
 
+\renewcommand\ref[1]{\rlap{\hskip-1pt\smash{\textsuperscript{#1}}}}
+\newcommand\note[1]{\textsuperscript{#1}\hskip2.5pt}
+
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.3}
+\setlength{\parskip}{8pt}
+\setlength{\parindent}{0pt}
 
 \begin{document}
 
@@ -49,10 +58,6 @@
 	{\large г. ИЛЛУ́КСТЪ}
 \end{center}
 
-\setlength{\tabcolsep}{8pt}
-\renewcommand{\arraystretch}{1.3}
-
-\noindent
 \begin{tabularx}{\textwidth}{rlr p{5.4cm} >{\raggedright\arraybackslash}X}
     \toprule
 	\multicolumn{2}{c}{\textbf{Число}\enspace} & \textbf{Время} & \textbf{Богослуженіе} & \textbf{Праздникъ} \\
@@ -102,9 +107,9 @@
 24. & Чт & 17.00 & Вечерня. Утреня &
 	\mr{Святителя Спиридо́на, епископа Тримиѳунтскаго и чудотворца} \\
 
-25.\rlap{\hskip-1pt\smash{\textsuperscript{†}}} & Пт & 9.00 & Божественная Литургія \\
+25.\ref{†} & Пт & 9.00 & Божественная Литургія \\
 
-27. & Вс & 9.00 & Божественная Литургія &
+27.\ref{‡} & Вс & 9.00 & Божественная Литургія &
 	\mr{\textbf{Недѣля 30-я по Пятидесятницѣ, святыхъ Праотецъ.} \newline
 	Мучениковъ Ѳирса, Левкі́я \newline
 	и Каллини́ка} \\
@@ -114,10 +119,11 @@
 	\addlinespace[1em]
     \bottomrule
 \end{tabularx}
-\vskip5mm
+\vskip8pt
 
-\centering\noindent\textsuperscript{†}\,%
-26 декабря въ 16.00 (суббота) состоится Таинство Елеосвященія,
+\note{†} 26 декабря въ 16.00 (суббота) состоится Таинство Елеосвященія,
 	или Соборованіе.
+
+\note{‡} 29 декабря въ 10.00 (вторникъ) будетъ уборка храма.
 
 \end{document}
